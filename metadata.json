@@ -1,0 +1,6 @@
+{
+  "name": "MeowMate",
+  "description": "Your cat's daily care companion. Track feeding, set reminders, maintain logs, check breed facts, and ask Meow AI.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
